@@ -1,0 +1,87 @@
+.task-card {
+  background-color: #333333;
+  padding: 16px;
+  border-radius: 8px;
+  border-left: 5px solid #00e5ff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.task-card.done {
+  border-left-color: #03dac6;
+  background-color: #2c3e38;
+}
+
+.task-card.done .task-text {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.task-header {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.priority-badge {
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-weight: bold;
+  color: #000;
+}
+
+.priority-badge.high {
+  background-color: #cf6679;
+}
+
+.priority-badge.medium {
+  background-color: #f6e58d;
+}
+
+.priority-badge.low {
+  background-color: #81ecec;
+}
+
+.task-text {
+  font-size: 16px;
+  color: #e0e0e0;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+.task-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 4px;
+}
+
+.task-actions button {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: opacity 0.2s;
+  color: #000;
+}
+
+.task-actions button:hover {
+  opacity: 0.85;
+}
+
+.btn-complete {
+  background-color: #03dac6;
+}
+
+.btn-undo {
+  background-color: #f6e58d;
+}
+
+.btn-delete {
+  background-color: #cf6679;
+  color: #fff !important;
+}
